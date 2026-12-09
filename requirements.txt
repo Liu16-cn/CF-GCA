@@ -1,0 +1,21 @@
+# Core dependencies. PyTorch (with torchaudio) is installed separately to match
+# the local CUDA build, e.g.:
+#   conda install pytorch torchaudio pytorch-cuda=11.8 -c pytorch -c nvidia
+# See environment.yml for a full conda environment.
+
+transformers>=4.29
+numpy>=1.23
+scipy>=1.10
+scikit-learn>=1.2
+pandas>=2.0
+matplotlib>=3.7
+seaborn>=0.12
+soundfile>=0.12
+tqdm>=4.65
+PyYAML>=6.0
+librosa>=0.10
+torchsummary>=1.5
+
+# Optional: emotion2vec audio features for the MIUST baseline / encoder ablation.
+# funasr>=1.0
+# modelscope>=1.10

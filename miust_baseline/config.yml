@@ -1,0 +1,24 @@
+exp:
+  seed: 53            # MIUST's reported seed; override with --seed for multi-seed runs
+  audio_dir: "emotion2vec_iemocap"
+  text_dir: "bert_iemocap_wordlevel"
+  iemocap_csv: "iemocap_csv"
+  num_sessions: 5
+  val_ratio: 0.1      # validation carved from the 4 TRAINING sessions
+  val_seed: 0         # stratified val-split seed (never touches the held-out session)
+train:
+  batch_size: 128
+  optimizer:
+    lr: 0.0005
+  epoch: 70
+model:
+  text_feat_dim: 768
+  audio_feat_dim: 768
+  hidden_dim: 128
+  num_classes: 4
+  num_heads: 2
+  num_layers: 2
+  direction: 2
+  hidden_size1: 128
+  hidden_size2: 128
+  attention_size: 4

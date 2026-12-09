@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Results / checkpoints / data (do not version)
+working/
+scripts/working/
+scripts/checkpoints/
+scripts/data/
+scripts/*_preprocessed/
+scripts/mlruns/
+*.pkl
+*.npy
+*.npz
+*.csv
+
+# Model weights
+src/llm/
+
+# Logs and artifacts
+*.log
+*.aux
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.blg
+
+# Editor / OS
+.vscode/
+.idea/
+.trae/
+.DS_Store
